@@ -18,3 +18,4 @@ Bản đang chạy: [programmingedu.io.vn](https://www.programmingedu.io.vn/)
 - Mốc hiện tại: [Production 31/12/2026](https://github.com/ProgrammingEdu-USTH/pe-usth/milestone/1).
 - Cách vận hành, vai trò và nhịp tuần: [docs/VAN-HANH.md](https://github.com/ProgrammingEdu-USTH/.github/blob/main/docs/VAN-HANH.md).
 - Bảng "ai đang chờ ai" tự đăng mỗi sáng thứ Hai ở [issue nhãn nhip-tuan](https://github.com/ProgrammingEdu-USTH/.github/issues?q=label%3Anhip-tuan).
+- Tài liệu nội bộ: mục lục ở repo riêng tư `tai-lieu` (thành viên tổ chức mới thấy).
