@@ -10,7 +10,7 @@ Bản đang chạy: [programmingedu.io.vn](https://www.programmingedu.io.vn/)
 |:--|:--|
 | [pe-usth](https://github.com/ProgrammingEdu-USTH/pe-usth) | Ứng dụng: Next.js (frontend) và NestJS + Prisma (backend). `main` là production |
 | [Giao_Trinh_PE](https://github.com/ProgrammingEdu-USTH/Giao_Trinh_PE) | Giáo trình: bài học, câu hỏi, bài tập |
-| [demo_web](https://github.com/ProgrammingEdu-USTH/demo_web) | Bản Django + Next cũ, ít cập nhật |
+| [R-D](https://github.com/ProgrammingEdu-USTH/R-D) (trước là `demo_web`) | Bản Django + Next cũ, ít cập nhật |
 
 ## Làm việc cùng đội
 
