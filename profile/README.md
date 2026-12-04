@@ -10,7 +10,7 @@ Bản đang chạy: [programmingedu.io.vn](https://www.programmingedu.io.vn/)
 |:--|:--|
 | [pe-usth](https://github.com/ProgrammingEdu-USTH/pe-usth) | Ứng dụng: Next.js (frontend) và NestJS + Prisma (backend). `main` là production |
 | [Giao_Trinh_PE](https://github.com/ProgrammingEdu-USTH/Giao_Trinh_PE) | Giáo trình: bài học, câu hỏi, bài tập |
-| [demo_web](https://github.com/ProgrammingEdu-USTH/demo_web) | Bản Django + Next cũ, ít cập nhật |
+| [R-D](https://github.com/ProgrammingEdu-USTH/R-D) (trước là `demo_web`) | Bản Django + Next cũ, ít cập nhật |
 
 ## Làm việc cùng đội
 
@@ -18,3 +18,4 @@ Bản đang chạy: [programmingedu.io.vn](https://www.programmingedu.io.vn/)
 - Mốc hiện tại: [Production 31/12/2026](https://github.com/ProgrammingEdu-USTH/pe-usth/milestone/1).
 - Cách vận hành, vai trò và nhịp tuần: [docs/VAN-HANH.md](https://github.com/ProgrammingEdu-USTH/.github/blob/main/docs/VAN-HANH.md).
 - Bảng "ai đang chờ ai" tự đăng mỗi sáng thứ Hai ở [issue nhãn nhip-tuan](https://github.com/ProgrammingEdu-USTH/.github/issues?q=label%3Anhip-tuan).
+- Tài liệu nội bộ: mục lục ở repo riêng tư `tai-lieu` (thành viên tổ chức mới thấy).

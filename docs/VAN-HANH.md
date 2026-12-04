@@ -30,7 +30,7 @@ Trạng thái các điều dưới đây: **[ĐỀ XUẤT]** cho tới khi chủ
 | Team | Mảng (nhãn) | Phạm vi |
 |:--|:--|:--|
 | `frontend` | `area:frontend` | Thư mục `frontend/` của pe-usth |
-| `backend-db` | `area:backend`, `area:ha-tang` | API, Prisma, runner Đấu trường |
+| `backend-db` | `area:backend`, `area:ha-tang`, `area:ml-ai` | API, Prisma, runner Đấu trường; dữ liệu và mô hình (ML/AI) |
 | `giao-trinh` | `area:giao-trinh` | Repo Giao_Trinh_PE |
 | `production` | `area:ha-tang` | CI, deploy, quy trình trên `main` |
 
@@ -39,7 +39,7 @@ Nhãn `area:*` tự gắn từ trường *Mảng* của issue.
 ## 4. Vai trò
 
 - **Chủ dự án** (`PCBoiz`): chỉ định việc, quyết các việc ở cột `Cho quyet`, quyết cái gì được lên production.
-- **Reviewer giáo trình** (`SiPhung953`): chỉ review PR của Giao_Trinh_PE, không nhận việc làm. Mọi PR vào Giao_Trinh_PE tự mời người này (qua `CODEOWNERS`).
+- **Reviewer giáo trình** (`NguyenNammmm`, thay `SiPhung953` theo quyết định của chủ dự án 04/12/2026; `doancongminh23bi14287` phụ trợ thủ công): chỉ review PR của Giao_Trinh_PE. Mọi PR vào Giao_Trinh_PE tự mời reviewer qua `CODEOWNERS` (sau khi PR đổi `CODEOWNERS` được gộp).
 - **Thành viên team**: nhận việc thuộc mảng của team mình theo bảng công việc.
 
 ## 5. Nhịp tuần
@@ -63,3 +63,7 @@ Trong bảng công việc: **⋯ → Workflows**, bật:
 - *Auto-add to project* cho `pe-usth` và `Giao_Trinh_PE` (lọc `is:issue,pr is:open`)
 
 Nhờ đó cột trạng thái tự chạy, không ai phải kéo thẻ bằng tay.
+
+## 7. Tài liệu ở đâu
+
+Mọi tài liệu của tổ chức có mục lục ở repo riêng tư `ProgrammingEdu-USTH/tai-lieu` (chỉ thành viên thấy). Tài liệu mà mã hoặc CI còn đọc thì giữ ở repo nguồn và được sao về đó mỗi ngày; muốn sửa thì sửa ở repo nguồn.
