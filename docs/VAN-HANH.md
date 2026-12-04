@@ -40,6 +40,7 @@ Nhãn `area:*` tự gắn từ trường *Mảng* của issue.
 
 - **Chủ dự án** (`PCBoiz`): chỉ định việc, quyết các việc ở cột `Cho quyet`, quyết cái gì được lên production.
 - **Reviewer giáo trình** (`NguyenNammmm`, thay `SiPhung953` theo quyết định của chủ dự án 04/12/2026; `doancongminh23bi14287` phụ trợ thủ công): chỉ review PR của Giao_Trinh_PE. Mọi PR vào Giao_Trinh_PE tự mời reviewer qua `CODEOWNERS` (sau khi PR đổi `CODEOWNERS` được gộp).
+- **Nhân sự theo dõi của chủ dự án** (`hoanglongabudhabi-dotcom`): được @ trên mọi việc đang mở để theo dõi tiến độ và báo lại chủ dự án khi có thay đổi, kẹt hoặc trễ hạn. Có quyền đọc bảng công việc. Không quyết thay chủ dự án.
 - **Thành viên team**: nhận việc thuộc mảng của team mình theo bảng công việc.
 
 ## 5. Nhịp tuần
